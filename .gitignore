@@ -1,0 +1,6 @@
+venv
+__pycache__
+.mypy_cache
+.coverage
+#llm_dev_environment.egg-info
+#docs
